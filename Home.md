@@ -10,7 +10,9 @@ HeaderView还是不能用RecyclerView中的Item来做， 还得是把整个Recyc
 
 ## 方式二： 用组合控件来实现
 实现思路是在一个FrameLayout容器中， 添加HeaderView和RecyclerView， 
-`<?xml version="1.0" encoding="utf-8"?>
+`
+
+<?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
@@ -26,7 +28,10 @@ HeaderView还是不能用RecyclerView中的Item来做， 还得是把整个Recyc
         android:layout_width="match_parent"
         android:layout_height="match_parent"></android.support.v7.widget.RecyclerView>
 
-</FrameLayout>`
+</FrameLayout>
+
+
+`
 
 FooterView作为RecyclerView的一个简单的item. 
 
